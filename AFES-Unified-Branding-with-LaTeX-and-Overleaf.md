@@ -1,5 +1,3 @@
-# AFES Unified Branding with LaTeX and Overleaf
-
 ## ABSTRACT
 
 This page outlines and documents the [`afesbrand`](https://github.com/dcpurton/afesbrand) [LaTeX](https://www.latex-project.org/) package. LaTeX is a high quality macro based typesetting system. The afesbrand package extends the LaTeX typesetting system to produce all kinds of AFES unified branding elements as recommended on the AFES Unified Branding site.

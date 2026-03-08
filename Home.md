@@ -53,7 +53,7 @@ If the AFES Brand Factory Overleaf project is closed or not active, you can open
 Full documentation for the `afesbrand` LaTeX package is available by clicking on the Help button in the extension.
 
 <div align=center>
-  <img width="1000" src="https://raw.githubusercontent.com/dcpurton/afesbrand-overleaf-helper/main/screenshot.png"/>
+  <img width="80%" src="https://raw.githubusercontent.com/dcpurton/afesbrand-overleaf-helper/main/screenshot.png"/>
 </div>
 
 ## GETTING HELP

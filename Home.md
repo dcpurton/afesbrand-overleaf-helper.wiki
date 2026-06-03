@@ -44,6 +44,8 @@ You only need to create the project once. It will remain in your account for the
 
 Note that the free tier of Overleaf has a very short compile timeout. If your compile times out, try to recompile as subsequent compiles are usually quicker.
 
+If you have a university email account it's possible you have premium access to Overleaf included. Try signing on with SSO and your university credentials.
+
 ### Using the Chrome extension
 
 Once you have successfully created the AFES Brand Factory project and it has compiled, click on the extension icon again and you should be able to copy the output as an SVG or PNG as well as download the output as a PDF, SVG or PNG. Unfortunately it's currently not possible to paste an SVG into Canva, so you will need to download and then import the file. It is possible to copy SVG data into other applications (e.g., Inkscape, Affinity Vector, PowerPoint, etc.).
